@@ -1,0 +1,192 @@
+
+
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  color: #111827;
+  background-color: #f3f4f6;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.book-list {
+  width: 100%;
+  max-width: 900px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem 1.75rem 2rem;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.book-list__header h1 {
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+.book-list__subtitle {
+  margin: 0.25rem 0 1.25rem;
+  color: #6b7280;
+}
+
+.book-list__form {
+  margin-bottom: 1.5rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 1rem 1rem 1.25rem;
+}
+
+.book-list__form fieldset {
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+
+.book-list__form legend {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.book-list__form-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.75rem;
+}
+
+.book-list__form-row label {
+  font-size: 0.875rem;
+  margin-bottom: 0.25rem;
+}
+
+.book-list__form-row input,
+.book-list__form-row textarea {
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  padding: 0.4rem 0.5rem;
+  font: inherit;
+}
+
+.book-list__form-row input:focus,
+.book-list__form-row textarea:focus {
+  outline: 2px solid #2563eb;
+  outline-offset: 1px;
+  border-color: #2563eb;
+}
+
+.book-list__add-button {
+  margin-top: 0.25rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.book-list__add-button:hover {
+  background: #1d4ed8;
+}
+
+.book-list__error {
+  color: #b91c1c;
+  font-size: 0.85rem;
+  margin: 0.25rem 0 0.25rem;
+}
+
+.book-list__items {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .book-list__items {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Book item */
+
+.book-item {
+  display: flex;
+  gap: 0.75rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 0.75rem;
+  background: #f9fafb;
+}
+
+.book-item__image-wrapper {
+  flex: 0 0 80px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.book-item__image {
+  width: 80px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+.book-item__image-placeholder {
+  width: 80px;
+  height: 110px;
+  border-radius: 6px;
+  border: 1px dashed #d1d5db;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  color: #9ca3af;
+  text-align: center;
+  padding: 0.25rem;
+}
+
+.book-item__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.book-item__title {
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+}
+
+.book-item__toggle {
+  align-self: flex-start;
+  border: none;
+  background: transparent;
+  color: #2563eb;
+  padding: 0;
+  margin-bottom: 0.3rem;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.book-item__toggle:hover {
+  text-decoration: underline;
+}
+
+.book-item__description {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.book-item__description--muted {
+  color: #9ca3af;
+  font-style: italic;
+}
